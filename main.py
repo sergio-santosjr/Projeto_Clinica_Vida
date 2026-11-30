@@ -22,10 +22,39 @@ class sistemaClinica: # Classe responável pelo gerenciamento do sistema
         self.proximo_id = 1
 
     def cadastrar_paciente(self): # Minha função/método responsável por cadastrar o pacientes e armazena-lo em minha lista [].
-       
-        nome = input("Digite o nome do paciente: ")
-        idade = int(input("Digite a idade do paciente: "))
-        telefone = input("Digite o telefone do paciente: ")
+
+        while True:
+
+            nome = input("Digite o nome do paciente: ").strip() # È um método nativo py para remover espaços em branco do início ao fim do texto. exemplo a recuo do inicío muito pra direita ou muito pra esquerda.
+            
+            if nome: # Verifica se a string possui algum conteúdo
+                break
+
+            print("Erro: o nome não pode ficar vazio.")
+
+
+        while True: # Utilizo um tratamento de erro try / except. Se o usuário digitar uma idade que não seja um número inteiro, aparece uma mensagem de erro e aparece para ele inserir um número do tipo inteiro.
+
+            try:    
+                idade = int(input("Digite a idade do paciente: "))
+
+                if idade <= 0: # Uma condicional if para caso for digitado uma idade menor ou igual a zero, o sistema não aceitar, e guia o usuário a inserir uma idade maior que zero.
+                    print("Erro: a idade deve ser maior que zero.")
+                    continue # Interrompe a iteração atual e volta para o início do While. Ele é acionado caso a idade seja inválida.
+
+                break # E se a idade for válida usamos o break para quebrar o laço.
+
+            except ValueError:
+                print("Erro: Digite uma idade válida utilizando números inteiros.")
+
+        while True:            
+
+            telefone = input("Digite o telefone do paciente: ").strip()
+
+            if telefone.isdigit() and len(telefone) in (10, 11): # isdigit() é um método nativo Py, ele verifica se todos os caracteres são digitos númericos.
+                break  # len() verifica o tamanho, quantos caracteres a variável possui. precisa de 10 ou 11.
+
+            print("Erro: digite um telefone válido com DDD e 10 ou 11 números.")
 
         paciente = Paciente(nome, idade, telefone)
         
