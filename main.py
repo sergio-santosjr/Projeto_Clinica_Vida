@@ -81,7 +81,7 @@ class sistemaClinica: # Classe responável pelo gerenciamento do sistema
 
         print(f"Total de pacientes cadastrados: {total}")
 
-    def caldular_idade_media(self):
+    def calcular_idade_media(self):
 
         if not self.pacientes:  # Verifica se existem pacientes, evita calcular média com uma lista vazia.
             print("Não há pacientes cadastrados")
@@ -132,6 +132,42 @@ class sistemaClinica: # Classe responável pelo gerenciamento do sistema
         print("7 - Identificar paciente mais velho")
         print("0 - Sair")
 
+    def executar_menu(self):
+
+        while True:
+
+            self.exibir_menu()
+
+            opcao = input("Escolha uma opção: ")
+
+            if opcao == "1":
+                self.cadastrar_paciente()
+
+            elif opcao == "2":
+                self.listar_pacientes()  
+
+            elif opcao == "3":
+                self.buscar_paciente()
+
+            elif opcao == "4":
+                self.calcular_total_pacientes()
+
+            elif opcao == "5":
+                self.calcular_idade_media()
+
+            elif opcao == "6":
+                self.identificar_mais_novo()
+
+            elif opcao == "7":
+                self.identificar_mais_velho()
+
+            elif opcao == "0":
+                print("Encerrando o sistema...")
+                break
+
+            else:
+                print("Opção inválida. Tente novamente.")             
+
 
 
 #------------------------------------------------------------
@@ -141,10 +177,14 @@ class sistemaClinica: # Classe responável pelo gerenciamento do sistema
 #paciente1 = Paciente("Carlos", 35, "34999999991") 
 #paciente2 = Paciente("Aninha", 22, "34999999991" )
 
+
+
 # Instanciando o sistema da clínica
 clinica = sistemaClinica()
-clinica.cadastrar_paciente()
-clinica.listar_pacientes()
+clinica.exibir_menu()
+clinica.executar_menu()
+#clinica.cadastrar_paciente()
+#clinica.listar_pacientes()
 
 #clinica.cadastrar_paciente(paciente1)
 #clinica.cadastrar_paciente(paciente2)
