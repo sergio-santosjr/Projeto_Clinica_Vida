@@ -36,7 +36,7 @@ O algoritmo realiza o cadastro de três pacientes, solicita nome e CPF, remove o
 
 "Implementação do algoritmo FIFO" (assets/algoritmo_fifo.png)
 
-Código-fonte: "Acessar algoritmo no Portugol Webstudio" (INSERIR_LINK_PORTUGOL)
+Código-fonte: "Acessar algoritmo no Portugol Webstudio" (https://portugol.dev/#share=0czdx8a)
 
 🧩Modelagem de sistemas — UML
 ---
