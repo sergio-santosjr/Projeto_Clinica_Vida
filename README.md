@@ -23,7 +23,7 @@ A documentação foi organizada no Notion, reunindo informações sobre o planej
 
 Esse espaço permite consultar o processo de construção do projeto e manter suas informações centralizadas.
 
-"Documentação do projeto no Notion" (assets/documentacao_notion.png)
+!["Documentação do projeto no Notion"](assets/documentacao_notion.png)
 
 Documentação completa: "Acessar documentação no Notion" (https://app.notion.com/p/Projeto-Integrado-Cl-nica-Vida-42564658efe8807da6e6fc32a9deb9d4?source=copy_link)
 
