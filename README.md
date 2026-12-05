@@ -14,7 +14,7 @@ O planejamento foi organizado no Trello, utilizando uma estrutura baseada na met
 
 As atividades foram distribuídas entre backlog, sprint atual, tarefas em andamento e tarefas concluídas, permitindo acompanhar as etapas de desenvolvimento e organizar o progresso do projeto.
 
-"Planejamento do projeto no Trello" (assets/trello.png)
+!["Planejamento do projeto no Trello"](assets/trello.png)
 
 📄Documentação
 ---
@@ -34,7 +34,7 @@ Foi desenvolvido um algoritmo em Portugol para simular o gerenciamento de uma fi
 
 O algoritmo realiza o cadastro de três pacientes, solicita nome e CPF, remove o primeiro elemento da fila e apresenta a fila atualizada.
 
-"Implementação do algoritmo FIFO" (assets/algoritmo_fifo.png)
+!["Implementação do algoritmo FIFO"](assets/algoritmo_fifo.png)
 
 Código-fonte: "Acessar algoritmo no Portugol Webstudio" (https://portugol.dev/#share=0czdx8a)
 
@@ -55,7 +55,7 @@ O diagrama apresenta dois atores, Secretária e Médico, e sete casos de uso:
 
 Também foram utilizados relacionamentos de associação e inclusão ("include") para representar as interações e dependências entre as funcionalidades.
 
-"Diagrama de casos de uso UML" (assets/Diagrama_Casos_De_Uso_UML_Imagem.png)
+!["Diagrama de casos de uso UML"](assets/Diagrama_Casos_De_Uso_UML_Imagem.png)
 
 💻Desenvolvimento do sistema — Python
 ---
@@ -68,7 +68,7 @@ A classe "SistemaClinica" concentra as operações de gerenciamento dos paciente
 
 O sistema também utiliza listas e dicionários para armazenar e organizar os dados, além de validações para tratar entradas inválidas.
 
-"Código-fonte do sistema em Python" (assets/codigo_python.png)
+!["Código-fonte do sistema em Python"](assets/codigo_python.png)
 
 🧮Lógica proposicional e análise de cenário
 ---
@@ -101,7 +101,7 @@ Resultados obtidos:
 
 Na análise de cenário, considerando A = F, B = V, C = V e D = F, o atendimento normal apresenta resultado falso, enquanto o atendimento de emergência apresenta resultado verdadeiro.
 
-"Tabelas-verdade da lógica proposicional" (assets/logica_proposicional.png)
+!["Tabelas-verdade da lógica proposicional"](assets/logica_proposicional.png)
 
 ⚙️Tecnologias e ferramentas utilizadas
 ---
