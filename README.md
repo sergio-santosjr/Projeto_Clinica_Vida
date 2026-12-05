@@ -142,6 +142,7 @@ python main.py
 
 📁Estrutura do projeto
 ---
+```text
 projeto-clinica-vida/
 │
 ├── main.py
@@ -154,10 +155,11 @@ projeto-clinica-vida/
     ├── documentacao_notion.png
     ├── logica_proposicional.png
     └── trello.png
+```    
 
 👨‍💻 Autor
 ---
 
 Desenvolvido por sergio-santosjr
 
-🔗GitHub[https://github.com/sergio-santosjr/Projeto_Clinica_Vida/tree/main/assets]
+🔗GitHub[https://github.com/sergio-santosjr/Projeto_Clinica_Vida/blob/main/README.md]
